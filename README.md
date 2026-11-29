@@ -1,10 +1,12 @@
 # Microsoft Entra ID – IAM Labs
 
-This repository documents my hands-on practice with Microsoft Entra ID and identity and access management (IAM). The labs focus on managing users, controlling access, configuring authentication, monitoring sign-ins, and administering a Microsoft Entra tenant.
+This repository documents my hands-on practice with Microsoft Entra ID and Identity and Access Management (IAM). The labs focus on identity administration, access control, authentication, security monitoring, and tenant governance.
 
-The goal is to build practical experience with identity administration and document each exercise, including the configurations performed and the results observed.
+The project uses a Microsoft Entra tenant and test accounts to practice administrative tasks, explore security features, troubleshoot access, and document the results.
 
 ## Completed Labs
+
+The following topics have been completed and documented.
 
 ### User and Account Management
 - User Management
@@ -28,15 +30,34 @@ The goal is to build practical experience with identity administration and docum
 - Configure Company Branding
 - Configure and Manage Entra Roles
 
-## Current and Upcoming Labs
+## Upcoming Labs
 
-These labs are part of the learning roadmap and will be documented as they are completed.
+The next labs are organized to prioritize features available through the Microsoft Entra ID P2 trial. Licensing and feature availability will be checked before each exercise.
 
-| Lab | Topic | Status |
+### Priority: Microsoft Entra ID P2 Features
+
+| Lab | Topic | Focus |
 |---|---|---|
-| 15 | Custom Domain Configuration | In Progress |
-| 16 | Upcoming Lab | Planned |
-| 17 | Upcoming Lab | Planned |
+| 15 | Conditional Access Policies | MFA requirements, legacy authentication blocking, location conditions, Report-only mode, and policy troubleshooting |
+| 16 | Privileged Identity Management (PIM) | Eligible role assignments, just-in-time access, activation requirements, and justification |
+| 17 | Access Reviews | Reviewing group membership and guest-user access |
+| 18 | Identity Protection | User risk, sign-in risk, risk detections, and investigation |
+| 19 | Entitlement Management | Access packages, approval workflows, and expiration settings |
+
+### Additional Identity Administration Labs
+
+| Lab | Topic | Focus |
+|---|---|---|
+| 20 | Custom Domain Configuration | Adding and verifying a custom domain and understanding user principal names (UPNs) |
+| 21 | Role Assignments and Permission Evaluation | Reviewing role scopes, permissions, and access behavior |
+| 22 | Tenant-Wide Settings | Reviewing and configuring tenant-level administrative settings |
+
+### Advanced and Extended Learning
+
+| Lab | Topic | Focus |
+|---|---|---|
+| 23 | Microsoft Graph PowerShell Automation | Automating user creation and offboarding |
+| 24 | Hybrid Identity with Microsoft Entra Connect | Connecting on-premises Active Directory with Microsoft Entra ID |
 
 ## Skills Practiced
 
@@ -47,8 +68,8 @@ These labs are part of the learning roadmap and will be documented as they are c
 - Password resets and account recovery
 - Guest user and external identity management
 - Enterprise application and SSO configuration
-- Sign-in log and audit log review
-- Identity troubleshooting and access investigation
+- Sign-in and audit log investigation
+- Identity troubleshooting
 - Administrative Units and delegated administration
 - Entra role assignment and administration
 - Microsoft 365 tenant administration
@@ -59,25 +80,15 @@ These labs are part of the learning roadmap and will be documented as they are c
 - Microsoft 365 tenant
 - Microsoft Entra ID P2 trial features
 - Test user accounts and administrative roles
-
-## Future Learning Goals
-
-As I continue building this project, I plan to explore additional identity and security administration topics, including:
-
-- Conditional Access policies
-- Privileged Identity Management (PIM)
-- Access reviews and identity governance
-- Microsoft Graph and PowerShell administration
-- Identity lifecycle management
-- Cloud identity security best practices
+- Windows Server Active Directory lab environment
 
 ## Repository Structure
 
 - `Labs/` – Lab documentation and step-by-step exercises
 - `screenshots/` – Screenshots showing configurations and results
 
-Each lab includes documentation of the objective, steps performed, and relevant screenshots where applicable.
+Each lab documents its objective, the steps performed, and relevant screenshots where applicable.
 
 ## About This Project
 
-This is an ongoing hands-on learning project focused on developing practical Microsoft Entra ID and IAM administration skills. The documentation reflects the work completed in my own lab environment and will be updated as new labs are finished.
+This is an ongoing hands-on learning project focused on developing practical Microsoft Entra ID and IAM administration skills. The documentation reflects exercises completed in my own lab environment and will be updated as additional labs are finished.
