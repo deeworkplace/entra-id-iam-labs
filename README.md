@@ -6,7 +6,7 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 
 ## Completed Labs
 
-16 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
+17 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
 
 | # | Lab | Area | Documentation |
 | --- | --- | --- | --- |
@@ -30,16 +30,31 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 
 ## Upcoming Labs
 
-The next labs prioritize features available through the Microsoft Entra ID P2 trial. Licensing and feature availability are checked before each exercise and noted in the lab.
+The roadmap has been revised to prioritize Microsoft Entra ID P2 features while the 30-day trial is active. Since some advanced identity security and governance capabilities require premium licensing, these exercises will take priority before continuing with the remaining labs.
 
-### Priority: Microsoft Entra ID P2 Features
+The core lab numbering remains unchanged. Additional exercises will build on previously completed labs without changing the numbered sequence.
+
+### Priority 1: Microsoft Entra ID P2 Features
 
 | # | Topic | Focus |
 | --- | --- | --- |
-| 18 | Identity Protection | User risk, sign-in risk, risk detections, and investigation |
-| 19 | Entitlement Management | Access packages, approval workflows, and expiration settings |
+| 18 | Identity Protection | User risk, sign-in risk, risk detections, investigation, and risk-based policies |
+| 19 | Entitlement Management | Access packages, approval workflows, assignment policies, and expiration settings |
 
-### Additional Identity Administration
+### Priority 2: Additional P2 Exercises
+
+These supplementary exercises extend the Conditional Access and PIM labs already completed.
+
+| Related Lab | Exercise | Focus |
+| --- | --- | --- |
+| Lab 15 | Risk-Based Conditional Access | Using user and sign-in risk conditions in Conditional Access policies |
+| Lab 16 | PIM for Groups | Eligible group membership, just-in-time activation, and time-limited access |
+
+These exercises will be completed where trial licensing and tenant capabilities permit. Any limitations will be documented.
+
+### Priority 3: Remaining IAM Administration Labs
+
+The following labs remain in the original roadmap and will continue after the time-sensitive P2 exercises.
 
 | # | Topic | Focus |
 | --- | --- | --- |
@@ -52,10 +67,11 @@ The next labs prioritize features available through the Microsoft Entra ID P2 tr
 | --- | --- | --- |
 | 22 | Microsoft Graph PowerShell Automation | Automating user creation and offboarding |
 | 23 | Custom Domain Configuration | Adding and verifying a custom domain and understanding user principal names (UPNs) |
-| 24 | Hybrid Identity with Microsoft Entra Connect | Connecting on-premises Active Directory with Microsoft Entra ID (builds on lab 23 and my [Active Directory labs](https://github.com/deeworkplace/windows-server-active-directory-labs) |
+| 24 | Hybrid Identity with Microsoft Entra Connect | Connecting on-premises Active Directory with Microsoft Entra ID; builds on Lab 23 and my [Active Directory labs](https://github.com/deeworkplace/windows-server-active-directory-labs) |
 
 ## Skills Practiced
 
+**Completed lab experience**
 - Microsoft Entra ID user and group administration
 - Identity and access management fundamentals
 - Role-based access control (RBAC)
@@ -67,13 +83,24 @@ The next labs prioritize features available through the Microsoft Entra ID P2 tr
 - Identity troubleshooting
 - Administrative units and delegated administration
 - Entra role assignment and administration
+- Conditional Access policy configuration
+- Privileged Identity Management (PIM)
+- Access reviews and access approval workflows
 - Microsoft 365 tenant administration
+
+**Upcoming areas of study**
+- Identity Protection and risk investigation
+- Risk-based Conditional Access
+- Entitlement Management and access packages
+- PIM for Groups
+- Microsoft Graph PowerShell automation
+- Hybrid identity administration
 
 ## Tools and Environment
 
 - Microsoft Entra admin center
 - Microsoft 365 tenant
-- Microsoft Entra ID P2 trial (features used are noted in each lab)
+- Microsoft Entra ID P2 30-day trial (used to explore premium identity security and governance features; licensing limitations are documented in relevant labs)
 - Test user accounts and administrative roles
 - Windows Server Active Directory lab environment (separate repository, linked above)
 
@@ -85,3 +112,4 @@ The next labs prioritize features available through the Microsoft Entra ID P2 tr
 ## About This Project
 
 This is an ongoing hands-on learning project focused on developing practical Microsoft Entra ID and IAM administration skills. The documentation reflects exercises completed in my own lab environment and is updated as additional labs are finished.
+  
