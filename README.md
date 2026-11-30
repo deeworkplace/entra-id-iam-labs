@@ -6,7 +6,7 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 
 ## Completed Labs
 
-14 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
+15 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
 
 | # | Lab | Area | Documentation |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 | 12 | Entra ID Sign-in Monitoring, Incident Review, and Investigation | Authentication and Security | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/12-configure-company-branding.md) |
 | 13 | Configure Company Branding | Tenant Administration and Governance | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/13-configure-manage-entra-roles.md) |
 | 14 | Configure and Manage Entra Roles | Tenant Administration and Governance | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/14-administrative-units-delegated-administration.md) |
-| 15 | Conditional Access Policies | MFA requirements, legacy authentication blocking, location conditions, Report-only mode, and policy troubleshooting | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/15-conditional-access-policies.md) |
+| 15 | Conditional Access Policies | Administrator MFA enforcement with live sign-in verification, legacy authentication blocking, trusted location conditions, Report-only mode, and policy troubleshooting | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/15-conditional-access-policies.md) |
 
 ## Upcoming Labs
 
