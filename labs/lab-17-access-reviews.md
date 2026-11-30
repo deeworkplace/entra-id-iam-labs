@@ -91,17 +91,21 @@ Submitted the decision through Microsoft My Access.
 
 ### 6. Verify the Final Result
 
-Returned to the Microsoft Entra admin center and checked the Results page.
+Returned to Microsoft Entra admin center and checked the Results page.
 
 Confirmed that Chris Green's outcome changed from Not reviewed to Approved.
 
-![Approved result](../screenshots/lab-17-access-review-approved-result.jpg)
+**Reviewer confirmation – Microsoft My Access**
 
-![Final access review results](../screenshots/lab-17-access-review-final-results.jpg)
+![Approval submitted by reviewer](../screenshots/lab-17-access-review-approved-result.jpg)
+
+**Administrator verification – Microsoft Entra admin center**
+
+![Final approved access review result](../screenshots/lab-17-access-review-final-results.jpg)
 
 ### 7. Verify the Audit Record
 
-Opened the approval event in the review's Audit logs and verified that the approval was recorded.
+Opened the approval event in the review's Audit logs in Microsoft Entra Admin Center and verified that the approval was recorded.
 
 ![Access review approval audit event](../screenshots/lab-17-access-review-approval-audit.jpg)
 
