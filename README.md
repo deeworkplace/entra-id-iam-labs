@@ -24,6 +24,7 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 | 12 | Entra ID Sign-in Monitoring, Incident Review, and Investigation | Authentication and Security | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/12-configure-company-branding.md) |
 | 13 | Configure Company Branding | Tenant Administration and Governance | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/13-configure-manage-entra-roles.md) |
 | 14 | Configure and Manage Entra Roles | Tenant Administration and Governance | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/14-administrative-units-delegated-administration.md) |
+| 15 | Conditional Access Policies | MFA requirements, legacy authentication blocking, location conditions, Report-only mode, and policy troubleshooting | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/15-conditional-access-policies.md) |
 
 ## Upcoming Labs
 
@@ -33,7 +34,6 @@ The next labs prioritize features available through the Microsoft Entra ID P2 tr
 
 | # | Topic | Focus |
 | --- | --- | --- |
-| 15 | Conditional Access Policies | MFA requirements, legacy authentication blocking, location conditions, Report-only mode, and policy troubleshooting |
 | 16 | Privileged Identity Management (PIM) | Eligible role assignments, just-in-time access, activation requirements, and justification |
 | 17 | Access Reviews | Reviewing group membership and guest-user access |
 | 18 | Identity Protection | User risk, sign-in risk, risk detections, and investigation |
