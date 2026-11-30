@@ -6,7 +6,7 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 
 ## Completed Labs
 
-15 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
+16 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
 
 | # | Lab | Area | Documentation |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 | 13 | Configure Company Branding | Tenant Administration and Governance | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/13-configure-manage-entra-roles.md) |
 | 14 | Configure and Manage Entra Roles | Tenant Administration and Governance | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/14-administrative-units-delegated-administration.md) |
 | 15 | Conditional Access Policies | Administrator MFA enforcement with live sign-in verification, legacy authentication blocking, trusted location conditions, Report-only mode, and policy troubleshooting | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/15-conditional-access-policies.md) |
+| 16 | Privileged Identity Management (PIM) | Eligible role assignments, just-in-time activation, time-limited privileged access, assignment verification, and audit history | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/16-privileged-identity-management.md) | 
 
 ## Upcoming Labs
 
@@ -34,7 +35,6 @@ The next labs prioritize features available through the Microsoft Entra ID P2 tr
 
 | # | Topic | Focus |
 | --- | --- | --- |
-| 16 | Privileged Identity Management (PIM) | Eligible role assignments, just-in-time access, activation requirements, and justification |
 | 17 | Access Reviews | Reviewing group membership and guest-user access |
 | 18 | Identity Protection | User risk, sign-in risk, risk detections, and investigation |
 | 19 | Entitlement Management | Access packages, approval workflows, and expiration settings |
