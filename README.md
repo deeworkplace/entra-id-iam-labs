@@ -6,7 +6,7 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 
 ## Completed Labs
 
-17 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
+18 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
 
 | # | Lab | Area | Documentation |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 | 15 | Conditional Access Policies | Administrator MFA enforcement with live sign-in verification, legacy authentication blocking, trusted location conditions, Report-only mode, and policy troubleshooting | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/15-conditional-access-policies.md) |
 | 16 | Privileged Identity Management (PIM) | Eligible role assignments, just-in-time activation, time-limited privileged access, assignment verification, and audit history | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/16-privileged-identity-management.md) | 
 | 17 | Access Reviews | Configured a Microsoft Entra access review, assigned a named reviewer, reviewed group membership, submitted an approval, and verified the result and audit record. | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/lab-17-access-reviews.md) |
+| 18 | Identity Protection | Explored identity risk reports, reviewed MFA registration and legacy risk policy retirement, and investigated Conditional Access limitations. | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/18-identity-protection.md) |
 
 ## Upcoming Labs
 
@@ -38,7 +39,6 @@ The core lab numbering remains unchanged. Additional exercises will build on pre
 
 | # | Topic | Focus |
 | --- | --- | --- |
-| 18 | Identity Protection | User risk, sign-in risk, risk detections, investigation, and risk-based policies |
 | 19 | Entitlement Management | Access packages, approval workflows, assignment policies, and expiration settings |
 
 ### Priority 2: Additional P2 Exercises
