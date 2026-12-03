@@ -37,8 +37,6 @@ Reviewed the introductory walkthrough explaining Microsoft Entra ID Protection, 
 
 Reviewed the Identity Protection dashboard and its available reports and protection settings.
 
-![Identity Protection dashboard](../screenshots/lab-18-identity-protection-dashboard.jpg)
-
 ### 3. Risky Users
 
 Opened the Risky users report and reviewed the risk-level chart and available filters.
