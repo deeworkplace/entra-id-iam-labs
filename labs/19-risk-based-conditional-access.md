@@ -1,3 +1,4 @@
+
 # Lab 19 – Risk-Based Conditional Access
 
 ## Overview
@@ -11,6 +12,8 @@ The policies were configured in Report-only mode so their impact could be evalua
 **Policy name:** `CA002 - Sign-in Risk - Require MFA`
 
 Configured the policy to evaluate sign-in attempts classified as Medium or High risk.
+
+![Sign-in Risk Conditional Access Policy](../screenshots/lab-19-risk-based-ca-sign-in-risk-policy.jpg)
 
 | Setting | Configuration |
 |---|---|
@@ -28,6 +31,8 @@ This policy is intended to add an additional authentication requirement when Mic
 **Policy name:** `CA003 - User Risk - Require MFA`
 
 Created a separate policy to evaluate accounts classified as High user risk.
+
+![User Risk Conditional Access Policy](../screenshots/lab-19-risk-based-ca-user-risk-policy.jpg)
 
 | Setting | Configuration |
 |---|---|
