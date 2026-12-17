@@ -1,4 +1,4 @@
-# Lab 16 – Risk-Based Conditional Access
+# Lab 19 – Risk-Based Conditional Access
 
 ## Overview
 
