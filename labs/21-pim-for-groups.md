@@ -1,6 +1,6 @@
 # Lab 21 – Microsoft Entra Privileged Identity Management (PIM) for Groups
 
-## Objective
+## Objective 
 
 Configure time-limited eligible membership for an existing Microsoft Entra security group using Privileged Identity Management (PIM).
 
