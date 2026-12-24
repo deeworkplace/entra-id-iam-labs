@@ -6,7 +6,7 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 
 ## Completed Labs
 
-19 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
+21 labs are completed and documented. Each lab page includes the objective, steps performed, results, issues encountered, and screenshots.
 
 | # | Lab | Area | Documentation |
 |---|---|---|---|
@@ -29,28 +29,14 @@ I use a Microsoft Entra tenant and test accounts to practice administrative task
 | 17 | Access Reviews | Access review configuration, reviewer assignment, group membership review, approval, and audit verification | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/lab-17-access-reviews.md) |
 | 18 | Identity Protection | Identity risk reports, MFA registration review, legacy risk policy retirement, and Conditional Access limitations | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/18-identity-protection.md) |
 | 19 | Risk-Based Conditional Access | Separate sign-in risk and user risk policies, MFA requirements, and Report-only evaluation | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/19-risk-based-conditional-access.md) |
+| 20 | Entitlement Management | Access packages, approval workflows, assignment policies, and expiration settings | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/20-entra-entitlement-management.md) |
+| 21 | PIM for Groups | Eligible group membership, just-in-time activation, and time-limited access | [View](https://github.com/deeworkplace/entra-id-iam-labs/blob/main/labs/21-pim-for-groups.md) |
+
 
 ## Upcoming Labs
 
-The remaining roadmap prioritizes Microsoft Entra ID P2 features while the trial is available. Licensing and tenant limitations will be documented where they affect an exercise.
 
-### Priority 1: Microsoft Entra ID P2 Features
-
-| # | Topic | Focus |
-|---|---|---|
-| 20 | Entitlement Management | Access packages, approval workflows, assignment policies, and expiration settings |
-
-### Priority 2: Additional P2 Exercises
-
-These exercises extend the Conditional Access and PIM labs already completed.
-
-| Related Lab | Exercise | Focus |
-|---|---|---|
-| 21 | PIM for Groups | Eligible group membership, just-in-time activation, and time-limited access |
-
-These exercises will be completed where trial licensing and tenant capabilities permit. Any limitations will be documented.
-
-### Priority 3: Remaining IAM Administration Labs
+### Remaining IAM Administration Labs
 
 | # | Topic | Focus |
 |---|---|---|
